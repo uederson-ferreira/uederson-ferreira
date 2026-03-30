@@ -4,7 +4,7 @@
 <p align="center">
   💼 Construindo aplicações empresariais com IA, OCR e automação<br>
   🚀 Mais de 2 anos desenvolvendo sistemas em produção<br>
-  📍 Relocating to Dublin, Ireland (May 2026) | English: Intermediate
+  📍 English: Intermediate
 </p>
 
 ---
